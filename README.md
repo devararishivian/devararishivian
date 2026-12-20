@@ -6,8 +6,8 @@
 <p align="center">
   <a href="https://rishivian.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=C6F432&center=true&vCenter=true&width=660&lines=8%2B+years+of+software+engineering;APIs%2C+services%2C+and+system+integrations;Logistics%2C+commerce%2C+government%2C+and+manufacturing;Building+tools+for+AI-assisted+development;Based+in+Malang%2C+Indonesia+%C2%B7+UTC%2B7" />
-      <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=436F0B&center=true&vCenter=true&width=660&lines=8%2B+years+of+software+engineering;APIs%2C+services%2C+and+system+integrations;Logistics%2C+commerce%2C+government%2C+and+manufacturing;Building+tools+for+AI-assisted+development;Based+in+Malang%2C+Indonesia+%C2%B7+UTC%2B7" alt="8+ years of software engineering" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=C6F432&center=true&vCenter=true&width=660&lines=8%2B+years+of+software+engineering;Go+backends%2C+APIs%2C+and+third-party+integrations;Logistics%2C+commerce%2C+manufacturing%2C+government;Building+tools+for+AI-assisted+development;Based+in+Malang%2C+Indonesia+%C2%B7+UTC%2B7" />
+      <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=436F0B&center=true&vCenter=true&width=660&lines=8%2B+years+of+software+engineering;Go+backends%2C+APIs%2C+and+third-party+integrations;Logistics%2C+commerce%2C+manufacturing%2C+government;Building+tools+for+AI-assisted+development;Based+in+Malang%2C+Indonesia+%C2%B7+UTC%2B7" alt="8+ years of software engineering" />
     </picture>
   </a>
 </p>
@@ -18,14 +18,21 @@
   <a href="mailto:devvara@rishivian.dev"><img src="https://img.shields.io/badge/devvara@rishivian.dev-121314?style=flat-square&logo=maildotru&logoColor=C6F432" height="28" alt="devvara@rishivian.dev" /></a>
 </p>
 
+Hi, I'm Devvara. I've been writing software since 2018, from health-reporting apps for a
+government ministry to point-of-sale, factory, and logistics systems. Most of it is backend
+work, these days mostly in Go: APIs, integrations with other systems, and shared code that
+other services build on.
+
 ### 🚚 What I do
 
-- 🏗️ I build and operate Go backend services at [KiriminAja](https://kiriminaja.com), where my team runs package
-  creation, pricing, tracking, and integrations with 20 delivery providers.
-- 🧭 I've led project delivery as a technical lead and mentored interns and engineers
-  through onboarding, code review, and pairing.
-- 🤖 I work daily with Claude Code, OpenCode, and Pi, set up with custom subagents,
-  Agent Skills, and MCP, and in my own time I build tools for that workflow.
+- 🏗️ At [KiriminAja](https://kiriminaja.com), a logistics platform, I build Go services for a team that runs package
+  creation, pricing, tracking, and integrations with 20 delivery providers. Some of what
+  I write is shared: services other teams call and Go packages they import.
+- 🧭 Before that I was a technical lead at a smart-manufacturing company, leading delivery
+  of software for manufacturers and mentoring interns and engineers through onboarding,
+  code review, and pairing.
+- 🤖 I use Claude Code, OpenCode, and Pi every day, and in my own time I build small tools
+  for that workflow. Two of them are below.
 - 🔒 Most of my commits land in private repositories, which is why the graph is greener than the repository list.
 - 🌏 Looking for onsite or hybrid roles in Jakarta first, and open to relocating within Indonesia.
   Remote roles in Indonesia, remote roles worldwide (EOR or contractor, UTC+7, CET/UK hours),
@@ -52,7 +59,7 @@
   <tr>
     <td width="150" valign="top"><b>Services</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Go-121314?style=flat-square&logo=go&logoColor=C6F432" height="24" alt="Go" />
+      <img src="https://img.shields.io/badge/Go%20%28Fiber%2C%20Echo%29-121314?style=flat-square&logo=go&logoColor=C6F432" height="24" alt="Go (Fiber, Echo)" />
       <img src="https://img.shields.io/badge/PHP-121314?style=flat-square&logo=php&logoColor=C6F432" height="24" alt="PHP" />
       <img src="https://img.shields.io/badge/Laravel-121314?style=flat-square&logo=laravel&logoColor=C6F432" height="24" alt="Laravel" />
       <img src="https://img.shields.io/badge/TypeScript-121314?style=flat-square&logo=typescript&logoColor=C6F432" height="24" alt="TypeScript" />
@@ -85,7 +92,6 @@
       <img src="https://img.shields.io/badge/Nuxt-121314?style=flat-square&logo=nuxt&logoColor=989CA1" height="24" alt="Nuxt" />
       <img src="https://img.shields.io/badge/React-121314?style=flat-square&logo=react&logoColor=989CA1" height="24" alt="React" />
       <img src="https://img.shields.io/badge/Next.js-121314?style=flat-square&logo=nextdotjs&logoColor=989CA1" height="24" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-121314?style=flat-square&logo=typescript&logoColor=989CA1" height="24" alt="TypeScript" />
     </td>
   </tr>
 </table>
@@ -95,15 +101,8 @@
     <td width="50%" valign="top">
       <h4>Practice</h4>
       <p>
-        <img src="https://img.shields.io/badge/System%20design-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTEuNjIyIDEuNjAyYS43NS43NSAwIDAgMSAuNzU2IDBsMi4yNSAxLjMxM2EuNzUuNzUgMCAwIDEtLjc1NiAxLjI5NUwxMiAzLjExOEwxMC4xMjggNC4yMWEuNzUuNzUgMCAxIDEtLjc1Ni0xLjI5NXpNNS44OTggNS44MWEuNzUuNzUgMCAwIDEtLjI3IDEuMDI1bC0xLjE0LjY2NWwxLjE0LjY2NWEuNzUuNzUgMCAxIDEtLjc1NiAxLjI5NUwzLjc1IDguODA2di45NDRhLjc1Ljc1IDAgMCAxLTEuNSAwVjcuNWEuNzUuNzUgMCAwIDEgLjM3Mi0uNjQ4bDIuMjUtMS4zMTJhLjc1Ljc1IDAgMCAxIDEuMDI2LjI3bTEyLjIwNCAwYS43NS43NSAwIDAgMSAxLjAyNi0uMjdsMi4yNSAxLjMxMmEuNzUuNzUgMCAwIDEgLjM3Mi42NDh2Mi4yNWEuNzUuNzUgMCAwIDEtMS41IDB2LS45NDRsLTEuMTIyLjY1NGEuNzUuNzUgMCAxIDEtLjc1Ni0xLjI5NWwxLjE0LS42NjVsLTEuMTQtLjY2NWEuNzUuNzUgMCAwIDEtLjI3LTEuMDI1bS05IDUuMjVhLjc1Ljc1IDAgMCAxIDEuMDI2LS4yN0wxMiAxMS44ODJsMS44NzItMS4wOTJhLjc1Ljc1IDAgMSAxIC43NTYgMS4yOTVsLTEuODc4IDEuMDk2VjE1YS43NS43NSAwIDAgMS0xLjUgMHYtMS44MmwtMS44NzgtMS4wOTVhLjc1Ljc1IDAgMCAxLS4yNy0xLjAyNU0zIDEzLjVhLjc1Ljc1IDAgMCAxIC43NS43NXYxLjgybDEuODc4IDEuMDk1YS43NS43NSAwIDEgMS0uNzU2IDEuMjk1bC0yLjI1LTEuMzEyYS43NS43NSAwIDAgMS0uMzcyLS42NDh2LTIuMjVBLjc1Ljc1IDAgMCAxIDMgMTMuNW0xOCAwYS43NS43NSAwIDAgMSAuNzUuNzV2Mi4yNWEuNzUuNzUgMCAwIDEtLjM3Mi42NDhsLTIuMjUgMS4zMTJhLjc1Ljc1IDAgMSAxLS43NTYtMS4yOTVsMS44NzgtMS4wOTZWMTQuMjVhLjc1Ljc1IDAgMCAxIC43NS0uNzVtLTkgNS4yNWEuNzUuNzUgMCAwIDEgLjc1Ljc1di45NDRsMS4xMjItLjY1NGEuNzUuNzUgMCAxIDEgLjc1NiAxLjI5NWwtMi4yNSAxLjMxM2EuNzUuNzUgMCAwIDEtLjc1NiAwbC0yLjI1LTEuMzEzYS43NS43NSAwIDEgMSAuNzU2LTEuMjk1bDEuMTIyLjY1NFYxOS41YS43NS43NSAwIDAgMSAuNzUtLjc1IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=" height="24" alt="System design" />
-        <img src="https://img.shields.io/badge/API%20design-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMyA2YTMgMyAwIDAgMSAzLTNoMTJhMyAzIDAgMCAxIDMgM3YxMmEzIDMgMCAwIDEtMyAzSDZhMyAzIDAgMCAxLTMtM3ptMTQuMjUgNmEuNzUuNzUgMCAwIDEtLjIyLjUzbC0yLjI1IDIuMjVhLjc1Ljc1IDAgMSAxLTEuMDYtMS4wNkwxNS40NCAxMmwtMS43Mi0xLjcyYS43NS43NSAwIDEgMSAxLjA2LTEuMDZsMi4yNSAyLjI1Yy4xNDEuMTQuMjIuMzMxLjIyLjUzbS0xMC4yOC0uNTNhLjc1Ljc1IDAgMCAwIDAgMS4wNmwyLjI1IDIuMjVhLjc1Ljc1IDAgMSAwIDEuMDYtMS4wNkw4LjU2IDEybDEuNzItMS43MmEuNzUuNzUgMCAxIDAtMS4wNi0xLjA2eiIgY2xpcC1ydWxlPSJldmVub2RkIi8+PC9zdmc+" height="24" alt="API design" />
-        <img src="https://img.shields.io/badge/Database%20design-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI0M2RjQzMiI+PHBhdGggZD0iTTIxIDYuMzc1YzAgMi42OTItNC4wMyA0Ljg3NS05IDQuODc1UzMgOS4wNjcgMyA2LjM3NVM3LjAzIDEuNSAxMiAxLjVzOSAyLjE4MyA5IDQuODc1Ii8+PHBhdGggZD0iTTEyIDEyLjc1YzIuNjg1IDAgNS4xOS0uNTg2IDcuMDc4LTEuNjA5YTguMyA4LjMgMCAwIDAgMS44OTctMS4zODRxLjAyNC4xODIuMDI1LjM2OEMyMSAxMi44MTcgMTYuOTcgMTUgMTIgMTVzLTktMi4xODMtOS00Ljg3NXEwLS4xODYuMDI1LS4zNjhhOC4zIDguMyAwIDAgMCAxLjg5NyAxLjM4NEM2LjgwOSAxMi4xNjQgOS4zMTUgMTIuNzUgMTIgMTIuNzUiLz48cGF0aCBkPSJNMTIgMTYuNWMyLjY4NSAwIDUuMTktLjU4NiA3LjA3OC0xLjYwOWE4LjMgOC4zIDAgMCAwIDEuODk3LTEuMzg0cS4wMjQuMTgyLjAyNS4zNjhjMCAyLjY5Mi00LjAzIDQuODc1LTkgNC44NzVzLTktMi4xODMtOS00Ljg3NXEwLS4xODYuMDI1LS4zNjhhOC4zIDguMyAwIDAgMCAxLjg5NyAxLjM4NEM2LjgwOSAxNS45MTQgOS4zMTUgMTYuNSAxMiAxNi41Ii8+PHBhdGggZD0iTTEyIDIwLjI1YzIuNjg1IDAgNS4xOS0uNTg2IDcuMDc4LTEuNjA5YTguMyA4LjMgMCAwIDAgMS44OTctMS4zODRxLjAyNC4xODIuMDI1LjM2OGMwIDIuNjkyLTQuMDMgNC44NzUtOSA0Ljg3NXMtOS0yLjE4My05LTQuODc1cTAtLjE4Ni4wMjUtLjM2OGE4LjMgOC4zIDAgMCAwIDEuODk3IDEuMzg0QzYuODA5IDE5LjY2NCA5LjMxNSAyMC4yNSAxMiAyMC4yNSIvPjwvZz48L3N2Zz4=" height="24" alt="Database design" />
-        <img src="https://img.shields.io/badge/Microservices-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI0M2RjQzMiI+PHBhdGggZD0iTTUuNTA3IDQuMDQ4QTMgMyAwIDAgMSA3Ljc4NSAzaDguNDNhMyAzIDAgMCAxIDIuMjc4IDEuMDQ4bDEuNzIyIDIuMDA4QTQuNSA0LjUgMCAwIDAgMTkuNSA2aC0xNXEtLjM2NS4wMDEtLjcxNS4wNTZ6Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMS41IDEwLjVhMyAzIDAgMCAxIDMtM2gxNWEzIDMgMCAxIDEgMCA2aC0xNWEzIDMgMCAwIDEtMy0zbTE1IDBhLjc1Ljc1IDAgMSAxLTEuNSAwYS43NS43NSAwIDAgMSAxLjUgMG0yLjI1Ljc1YS43NS43NSAwIDEgMCAwLTEuNWEuNzUuNzUgMCAwIDAgMCAxLjVNNC41IDE1YTMgMyAwIDEgMCAwIDZoMTVhMyAzIDAgMSAwIDAtNnptMTEuMjUgMy43NWEuNzUuNzUgMCAxIDAgMC0xLjVhLjc1Ljc1IDAgMCAwIDAgMS41TTE5LjUgMThhLjc1Ljc1IDAgMSAxLTEuNSAwYS43NS43NSAwIDAgMSAxLjUgMCIgY2xpcC1ydWxlPSJldmVub2RkIi8+PC9nPjwvc3ZnPg==" height="24" alt="Microservices" />
-        <img src="https://img.shields.io/badge/Systems%20integration-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTUuOTcgMi40N2EuNzUuNzUgMCAwIDEgMS4wNiAwbDQuNSA0LjVhLjc1Ljc1IDAgMCAxIDAgMS4wNmwtNC41IDQuNWEuNzUuNzUgMCAxIDEtMS4wNi0xLjA2bDMuMjItMy4yMkg3LjVhLjc1Ljc1IDAgMCAxIDAtMS41aDExLjY5bC0zLjIyLTMuMjJhLjc1Ljc1IDAgMCAxIDAtMS4wNm0tNy45NCA5YS43NS43NSAwIDAgMSAwIDEuMDZsLTMuMjIgMy4yMkgxNi41YS43NS43NSAwIDAgMSAwIDEuNUg0LjgxbDMuMjIgMy4yMmEuNzUuNzUgMCAxIDEtMS4wNiAxLjA2bC00LjUtNC41YS43NS43NSAwIDAgMSAwLTEuMDZsNC41LTQuNWEuNzUuNzUgMCAwIDEgMS4wNiAwIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=" height="24" alt="Systems integration" />
-        <img src="https://img.shields.io/badge/Event--driven%20systems-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNS42MzYgNC41NzVhLjc1Ljc1IDAgMCAxIDAgMS4wNjFhOSA5IDAgMCAwIDAgMTIuNzI4YS43NS43NSAwIDEgMS0xLjA2IDEuMDZjLTQuMTAxLTQuMS00LjEwMS0xMC43NDggMC0xNC44NDlhLjc1Ljc1IDAgMCAxIDEuMDYgMG0xMi43MjggMGEuNzUuNzUgMCAwIDEgMS4wNiAwYzQuMTAxIDQuMSA0LjEwMSAxMC43NSAwIDE0Ljg1YS43NS43NSAwIDEgMS0xLjA2LTEuMDYxYTkgOSAwIDAgMCAwLTEyLjcyOGEuNzUuNzUgMCAwIDEgMC0xLjA2TTcuNzU3IDYuNjk3YS43NS43NSAwIDAgMSAwIDEuMDZhNiA2IDAgMCAwIDAgOC40ODZhLjc1Ljc1IDAgMCAxLTEuMDYgMS4wNmE3LjUgNy41IDAgMCAxIDAtMTAuNjA2YS43NS43NSAwIDAgMSAxLjA2IDBtOC40ODYgMGEuNzUuNzUgMCAwIDEgMS4wNiAwYTcuNSA3LjUgMCAwIDEgMCAxMC42MDZhLjc1Ljc1IDAgMCAxLTEuMDYtMS4wNmE2IDYgMCAwIDAgMC04LjQ4NmEuNzUuNzUgMCAwIDEgMC0xLjA2TTkuODc5IDguODE4YS43NS43NSAwIDAgMSAwIDEuMDZhMyAzIDAgMCAwIDAgNC4yNDNhLjc1Ljc1IDAgMSAxLTEuMDYxIDEuMDYxYTQuNSA0LjUgMCAwIDEgMC02LjM2NGEuNzUuNzUgMCAwIDEgMS4wNiAwbTQuMjQyIDBhLjc1Ljc1IDAgMCAxIDEuMDYxIDBhNC41IDQuNSAwIDAgMSAwIDYuMzY0YS43NS43NSAwIDAgMS0xLjA2LTEuMDZhMyAzIDAgMCAwIDAtNC4yNDNhLjc1Ljc1IDAgMCAxIDAtMS4wNjFNMTAuODc1IDEyYTEuMTI1IDEuMTI1IDAgMSAxIDIuMjUgMGExLjEyNSAxLjEyNSAwIDAgMS0yLjI1IDAiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==" height="24" alt="Event-driven systems" />
-        <img src="https://img.shields.io/badge/Production%20troubleshooting-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTAuNSAzLjc1YTYuNzUgNi43NSAwIDEgMCAwIDEzLjVhNi43NSA2Ljc1IDAgMCAwIDAtMTMuNU0yLjI1IDEwLjVhOC4yNSA4LjI1IDAgMSAxIDE0LjU5IDUuMjhsNC42OSA0LjY5YS43NS43NSAwIDEgMS0xLjA2IDEuMDZsLTQuNjktNC42OUE4LjI1IDguMjUgMCAwIDEgMi4yNSAxMC41IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=" height="24" alt="Production troubleshooting" />
-        <img src="https://img.shields.io/badge/Code%20review-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0iI0M2RjQzMiI+PHBhdGggZD0iTTQuOTEzIDIuNjU4cTMuMTE1LS40MDYgNi4zMzctLjQwOGMyLjE0NyAwIDQuMjYyLjEzOSA2LjMzNy40MDhjMS45MjIuMjUgMy4yOTEgMS44NjEgMy40MDUgMy43MjdhNC40IDQuNCAwIDAgMC0xLjAzMi0uMjExYTUxIDUxIDAgMCAwLTguNDIgMGMtMi4zNTguMTk2LTQuMDQgMi4xOS00LjA0IDQuNDM0djQuMjg2YTQuNDcgNC40NyAwIDAgMCAyLjQzMyAzLjk4NEw3LjI4IDIxLjUzQS43NS43NSAwIDAgMSA2IDIxdi00LjAzYTQ5IDQ5IDAgMCAxLTEuMDg3LS4xMjhDMi45MDUgMTYuNTggMS41IDE0LjgzMyAxLjUgMTIuODYyVjYuNjM4YzAtMS45NyAxLjQwNS0zLjcxOCAzLjQxMy0zLjk3OSIvPjxwYXRoIGQ9Ik0xNS43NSA3LjVxLTIuMDY1IDAtNC4wODYuMTY5QzEwLjEyNCA3Ljc5NyA5IDkuMTAzIDkgMTAuNjA5djQuMjg1YzAgMS41MDcgMS4xMjggMi44MTQgMi42NyAyLjk0cTEuODY1LjE1MyAzLjc2OC4xNjVsMi43ODIgMi43ODFhLjc1Ljc1IDAgMCAwIDEuMjgtLjUzdi0yLjM5bC4zMy0uMDI2YzEuNTQyLS4xMjUgMi42Ny0xLjQzMyAyLjY3LTIuOTR2LTQuMjg2YzAtMS41MDUtMS4xMjUtMi44MTEtMi42NjQtMi45NEE0OSA0OSAwIDAgMCAxNS43NSA3LjUiLz48L2c+PC9zdmc+" height="24" alt="Code review" />
-        <img src="https://img.shields.io/badge/Unit%20testing-121314?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0M2RjQzMiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTAuNSAzLjc5OHY1LjAyYTMgMyAwIDAgMS0uODc5IDIuMTIxbC0yLjM3NyAyLjM3N2E5Ljg1IDkuODUgMCAwIDEgNS4wOTEgMS4wMTNhOC4zIDguMyAwIDAgMCA1LjcxMy42MzZsLjI4NS0uMDcxbC0zLjk1NC0zLjk1NWEzIDMgMCAwIDEtLjg3OS0yLjEyMXYtNS4wMmEyNCAyNCAwIDAgMC0zIDBtNC41LjEzOGEuNzUuNzUgMCAwIDAgLjA5My0xLjQ5NUEyNSAyNSAwIDAgMCAxMiAyLjI1YTI1IDI1IDAgMCAwLTMuMDkzLjE5MUEuNzUuNzUgMCAwIDAgOSAzLjkzNnY0Ljg4MmExLjUgMS41IDAgMCAxLS40NCAxLjA2bC02LjI5MyA2LjI5NGMtMS42MiAxLjYyMS0uOTAzIDQuNDc1IDEuNDcxIDQuODhjMi42ODYuNDYgNS40NDcuNjk4IDguMjYyLjY5OHM1LjU3Ni0uMjM5IDguMjYyLS42OTdjMi4zNzQtLjQwNiAzLjA5Mi0zLjI2IDEuNDctNC44ODFMMTUuNDQgOS44NzlBMS41IDEuNSAwIDAgMSAxNSA4LjgxOHoiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==" height="24" alt="Unit testing" />
+        System design, API and database design, microservices, systems integration,
+        event-driven systems, production troubleshooting, code review, and unit testing.
       </p>
     </td>
     <td width="50%" valign="top">
@@ -135,7 +134,6 @@
       <a href="https://github.com/devararishivian/annorex"><b>annorex</b></a><br /><br />
       <img src="https://img.shields.io/badge/Rust-121314?style=flat-square&logo=rust" alt="Rust" />
       <img src="https://img.shields.io/github/v/release/devararishivian/annorex?style=flat-square&color=436f0b&label=release" alt="release" />
-      <img src="https://img.shields.io/github/stars/devararishivian/annorex?style=flat-square&color=436f0b" alt="stars" />
       <p>Review a coding agent's reply and changed files in a Rex pane, then send every note back in one message.</p>
       <code>brew install devararishivian/tap/annorex</code><br /><br />
     </td>
@@ -144,7 +142,6 @@
       <a href="https://github.com/devararishivian/opencode-omniroute"><b>opencode-omniroute</b></a><br /><br />
       <img src="https://img.shields.io/badge/TypeScript-121314?style=flat-square&logo=typescript" alt="TypeScript" />
       <img src="https://img.shields.io/npm/v/@devvara/oc-omniroute-plugin?style=flat-square&color=436f0b&label=npm" alt="npm" />
-      <img src="https://img.shields.io/github/stars/devararishivian/opencode-omniroute?style=flat-square&color=436f0b" alt="stars" />
       <p>Connect OpenCode to an OmniRoute gateway with a clean model picker and web tools.</p>
       <code>npm i -D @devvara/oc-omniroute-plugin</code><br /><br />
     </td>
